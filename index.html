@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="국내·일본·해외 오케스트라 수석·부수석·단원 모집 공고를 매주 우리말로 정리합니다.">
+<title>쏠미아 오디션 위클리</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+img{max-width:100%}[hidden]{display:none!important}
+:root{color-scheme:light dark;--velvet:#7d1730;--velvet-deep:#4e0d1d;--brass:#e0b04f;--brass-soft:#f3d98f;--bg:light-dark(#ffffff,#170b0f);--ink:light-dark(#1d1416,#f5ecee);--muted:light-dark(#6c5a5f,#c2acb2);--line:light-dark(#eadfe1,#3a2329);--panel:light-dark(#faf5f6,#21121a);--ok:light-dark(#1f7a4a,#6fd39d);--warn:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:700;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:radial-gradient(120% 90% at 85% 10%,#9c2240 0%,var(--velvet) 45%,var(--velvet-deep) 100%);color:#fbeff2}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--brass-soft);margin-bottom:18px}
+.brand b{font-family:"Gowun Batang",serif;font-size:22px;color:#fff}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.lede{font-size:17px;margin:16px 0 0;max-width:34em;color:#f1d9df}
+.asof{font-size:14px;color:#e4c3cb;margin:8px 0 0}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px;max-width:560px}
+.fig{border-top:2px solid var(--brass);padding-top:8px}
+.fig b{display:block;font-family:"Gowun Batang",serif;font-size:clamp(28px,4vw,40px);line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.fig span{font-size:13px;color:#e8cbd2}
+.art{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#3c0a17;box-shadow:0 30px 60px -30px #000}
+.art svg,.art img{display:block;width:100%;height:100%;object-fit:cover}
+.soon{background:var(--panel);border-bottom:1px solid var(--line)}
+.soon h2{font-size:24px}
+.soon p.sub{color:var(--muted);margin:4px 0 16px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip article{scroll-snap-align:start;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--velvet);border-radius:12px;padding:14px 16px}
+.strip .dd{color:var(--warn);font-weight:700;font-variant-numeric:tabular-nums}
+.strip h3{font-size:18px;margin:4px 0 2px}
+.strip p{margin:0;font-size:14px;color:var(--muted)}
+.list h2{font-size:clamp(24px,3vw,32px)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 20px}
+.tabs{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--panel)}
+.tabs button{font:inherit;font-size:15px;border:0;background:transparent;color:var(--ink);padding:8px 16px;border-radius:999px;cursor:pointer;min-height:40px}
+.tabs button[aria-pressed=true]{background:var(--velvet);color:#fff}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.count{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.post{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-variant-numeric:tabular-nums}
+.pill.hot{background:var(--velvet);border-color:var(--velvet);color:#fff}
+.where{margin-left:auto;font-size:13px;color:var(--muted)}
+.post h3{font-size:19px;line-height:1.35}
+.post dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:4px 0 0;font-size:15px}
+.post dt{color:var(--muted);white-space:nowrap}
+.post dd{margin:0;overflow-wrap:anywhere}
+.post .note{font-size:13px;color:var(--muted);margin:0}
+.post a.src{margin-top:auto;padding-top:6px;font-size:14px;font-weight:500;color:var(--velvet)}
+:root[data-theme=dark] .post a.src{color:var(--brass)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .post a.src{color:var(--brass)}}
+.empty{color:var(--muted);padding:24px 0}
+details.later{margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+details.later summary{cursor:pointer;font-weight:500}
+details.later ul{margin:10px 0 0;padding-left:1.2em;color:var(--muted);font-size:15px}
+.maker{background:var(--velvet-deep);color:#f6e7ea}
+.maker .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.maker h2{font-size:clamp(24px,3vw,32px);color:#fff}
+.maker p{color:#e2c6cd;margin:8px 0 18px}
+.maker label{display:block;font-size:14px;color:#e8cbd2;margin:12px 0 6px}
+.maker select{background:#2c0711;color:#fff;border-color:#6b2a3a;width:100%}
+.seg{display:inline-flex;gap:6px;flex-wrap:wrap}
+.seg button{font:inherit;font-size:15px;border:1px solid #6b2a3a;background:transparent;color:#fff;border-radius:10px;padding:9px 14px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--brass);border-color:var(--brass);color:#2a0710;font-weight:700}
+.save{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.save button{font:inherit;font-weight:700;font-size:16px;background:var(--brass);color:#2a0710;border:0;border-radius:12px;padding:12px 20px;min-height:48px;cursor:pointer}
+.save button:disabled{opacity:.5;cursor:default}
+.save small{color:#e2c6cd;font-size:14px}
+.preview{background:#2c0711;border-radius:16px;padding:12px;display:flex;justify-content:center}
+.preview img{max-height:560px;width:auto;border-radius:6px;box-shadow:0 20px 40px -20px #000}
+.foot{font-size:14px;color:var(--muted)}
+.foot p{margin:4px 0}
+@media(max-width:820px){.hero .wrap,.maker .wrap{grid-template-columns:1fr}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <div class="brand"><b>쏠미아</b><span>오디션 위클리</span></div>
+      <h1>이번 주 지원할 수 있는<br>오케스트라 오디션 <em id="n-open">—</em>건</h1>
+      <p class="lede">국내, 일본, 해외 오케스트라의 수석·부수석·단원 모집 공고를 매주 월요일 모아 우리말로 정리합니다. 선생님 말씀만 기다리지 않아도 돼요.</p>
+      <p class="asof" id="asof">공고를 불러오는 중이에요</p>
+      <div class="figs" aria-label="지역별 모집 중 공고 수">
+        <div class="fig"><b id="n-soon">—</b><span>7일 안에 마감</span></div>
+        <div class="fig"><b id="n-kr">—</b><span>국내</span></div>
+        <div class="fig"><b id="n-jp">—</b><span>일본</span></div>
+        <div class="fig"><b id="n-ov">—</b><span>그 밖의 해외</span></div>
+      </div>
+    </div>
+    <div class="art">
+      <img src="hero.jpg" width="1600" height="1200" alt="스포트라이트가 비추는 빈 무대 위 보면대와 나무 의자, 의자 위에 놓인 플루트">
+    </div>
+  </div>
+</section>
+
+<section class="soon band" id="soon" aria-labelledby="soon-h">
+  <div class="wrap">
+    <h2 id="soon-h">이번 주에 마감돼요</h2>
+    <p class="sub">7일 안에 접수가 끝나는 공고예요. 해외 마감 시각은 현지 시간이니 하루 여유를 두세요.</p>
+    <div class="strip" id="strip"></div>
+  </div>
+</section>
+
+<section class="list band" id="list" aria-labelledby="list-h">
+  <div class="wrap">
+    <h2 id="list-h">모집 중인 공고</h2>
+    <div class="ctrl">
+      <div class="tabs" role="group" aria-label="지역">
+        <button type="button" data-r="all" aria-pressed="true">전체</button>
+        <button type="button" data-r="kr" aria-pressed="false">국내</button>
+        <button type="button" data-r="jp" aria-pressed="false">일본</button>
+        <button type="button" data-r="ov" aria-pressed="false">그 밖의 해외</button>
+      </div>
+      <select id="f-fam" aria-label="악기군">
+        <option value="">모든 악기군</option><option>현악</option><option>목관</option><option>금관</option><option>타악</option>
+      </select>
+      <select id="f-pos" aria-label="직위">
+        <option value="">모든 직위</option><option>수석</option><option>부수석</option><option>단원</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <details class="later" id="later">
+      <summary>마감일을 확인 중인 공고 <span id="n-later"></span></summary>
+      <ul id="later-list"></ul>
+    </details>
+  </div>
+</section>
+
+<section class="maker band" id="card" aria-labelledby="card-h">
+  <div class="wrap">
+    <div>
+      <h2 id="card-h">인스타·카톡용 카드 만들기</h2>
+      <p>고른 조건에 맞는 공고를 마감이 가까운 순서로 담아 이미지로 만들어요.</p>
+      <label for="c-reg">지역</label>
+      <select id="c-reg"><option value="all">전체</option><option value="kr">국내</option><option value="jp">일본</option><option value="ov">그 밖의 해외</option></select>
+      <label for="c-fam">악기군</label>
+      <select id="c-fam"><option value="">모든 악기군</option><option>현악</option><option>목관</option><option>금관</option><option>타악</option></select>
+      <label>크기</label>
+      <div class="seg" role="group" aria-label="카드 크기">
+        <button type="button" data-s="feed" aria-pressed="true">세로 4:5 (인스타 피드)</button>
+        <button type="button" data-s="square" aria-pressed="false">정사각 1:1 (카톡)</button>
+      </div>
+      <div class="save">
+        <button type="button" id="dl" hidden>이미지 저장</button>
+        <small id="dl-msg">미리보기 이미지를 길게 누르거나 오른쪽 클릭해 저장할 수도 있어요.</small>
+      </div>
+    </div>
+    <div class="preview"><img id="c-img" alt="오디션 공고 카드 미리보기"></div>
+  </div>
+</section>
+
+<footer class="foot band">
+  <div class="wrap">
+    <p>쏠미아는 서울 서초동에서 음악하는 사람들의 연습과 만남을 준비하고 있어요.</p>
+    <p>공고는 각 기관 원문을 바탕으로 정리했어요. 마감일, 자격, 접수 방법은 지원 전에 꼭 원문에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script>
+{
+const $=(s)=>document.querySelector(s);
+const esc=(v)=>String(v??'').replace(/[&<>"']/g,(c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=(u)=>/^https?:\/\//i.test(u||'')?u:'';
+const todayStr=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul'}).format(new Date());
+const dayNum=(s)=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/864e5;
+const T=dayNum(todayStr);
+const md=(s)=>`${+s.slice(5,7)}월 ${+s.slice(8,10)}일`;
+const regOf=(r)=>String(r.place).startsWith('일본')?'jp':(r.region==='국내'?'kr':'ov');
+const regName={kr:'국내',jp:'일본',ov:'해외'};
+const has=(v,k)=>String(v||'').split('·').includes(k);
+let all=[],open=[],later=[];
+const st={r:'all',fam:'',pos:''};
+const cs={r:'all',fam:'',size:'feed'};
+
+function pill(r){return r.dday===0?'오늘 마감':'D-'+r.dday}
+
+function render(){
+  const rows=open.filter((r)=>(st.r==='all'||r.reg===st.r)&&(!st.fam||has(r.family,st.fam))&&(!st.pos||has(r.position,st.pos)));
+  $('#count').textContent=rows.length+'건';
+  $('#grid').innerHTML=rows.length?rows.map((r)=>{
+    const u=safeUrl(r.url);
+    return `<article class="post"><div class="top"><span class="pill${r.dday<=7?' hot':''}">${esc(pill(r))}</span><span class="where">${esc(r.place)}</span></div>
+<h3>${esc(r.org)}</h3>
+<dl><dt>악기</dt><dd>${esc(r.instruments)}</dd><dt>직위</dt><dd>${esc(r.position_detail)}</dd><dt>마감</dt><dd>${esc(md(r.deadline))}${r.deadline.slice(0,4)!==todayStr.slice(0,4)?' ('+esc(r.deadline.slice(0,4))+')':''}</dd>${r.period?`<dt>접수</dt><dd>${esc(r.period)}</dd>`:''}${r.audition&&r.audition!=='미확인'?`<dt>오디션</dt><dd>${esc(r.audition)}</dd>`:''}</dl>
+${r.note?`<p class="note">${esc(r.note)}</p>`:''}${u?`<a class="src" href="${esc(u)}" target="_blank" rel="noopener noreferrer">원문 공고 보기 ↗</a>`:''}</article>`}).join(''):'<p class="empty">조건에 맞는 공고가 없어요. 지역이나 악기군을 바꿔 보세요.</p>';
+}
+
+function renderTop(){
+  const soon=open.filter((r)=>r.dday<=7);
+  $('#n-open').textContent=open.length;
+  $('#n-soon').textContent=soon.length;
+  $('#n-kr').textContent=open.filter((r)=>r.reg==='kr').length;
+  $('#n-jp').textContent=open.filter((r)=>r.reg==='jp').length;
+  $('#n-ov').textContent=open.filter((r)=>r.reg==='ov').length;
+  $('#asof').textContent=`${md(todayStr)} 기준 · 매주 월요일 업데이트`;
+  $('#soon').hidden=!soon.length;
+  $('#strip').innerHTML=soon.map((r)=>`<article><span class="dd">${esc(pill(r))}</span><h3>${esc(r.org)}</h3><p>${esc(r.instruments)} · ${esc(r.position_detail)}</p></article>`).join('');
+  $('#n-later').textContent=later.length?`(${later.length}건)`:'';
+  $('#later').hidden=!later.length;
+  $('#later-list').innerHTML=later.map((r)=>{const u=safeUrl(r.url);return `<li>${esc(r.org)} · ${esc(r.instruments)} · ${esc(r.position_detail)}${u?` · <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">원문</a>`:''}</li>`}).join('');
+}
+
+/* card */
+const C={bg1:'#7d1730',bg2:'#4e0d1d',ink:'#fbeff2',muted:'#e2c0c8',brass:'#e0b04f',row:'rgba(255,255,255,0.07)',dark:'#2a0710'};
+function fit(ctx,text,max){text=String(text);if(ctx.measureText(text).width<=max)return text;let t=text;while(t.length&&ctx.measureText(t+'…').width>max)t=t.slice(0,-1);return t+'…'}
+function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+let lastBlob=null;
+async function drawCard(){
+  const W=1080,H=cs.size==='feed'?1350:1080,max=cs.size==='feed'?6:5;
+  const rows=open.filter((r)=>(cs.r==='all'||r.reg===cs.r)&&(!cs.fam||has(r.family,cs.fam))).slice(0,max);
+  const total=open.filter((r)=>(cs.r==='all'||r.reg===cs.r)&&(!cs.fam||has(r.family,cs.fam))).length;
+  try{await Promise.all([document.fonts.load('700 60px "Gowun Batang"'),document.fonts.load('500 30px "Noto Sans KR"'),document.fonts.load('700 30px "Noto Sans KR"')])}catch(e){}
+  const cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+  const g=x.createLinearGradient(0,0,W*0.4,H);g.addColorStop(0,C.bg1);g.addColorStop(1,C.bg2);x.fillStyle=g;x.fillRect(0,0,W,H);
+  const sp=x.createRadialGradient(W*0.82,0,10,W*0.82,0,W*0.7);sp.addColorStop(0,'rgba(246,210,122,0.28)');sp.addColorStop(1,'rgba(246,210,122,0)');x.fillStyle=sp;x.fillRect(0,0,W,H);
+  const P=72;
+  x.fillStyle=C.brass;x.font='700 34px "Gowun Batang", serif';x.textBaseline='alphabetic';x.fillText('쏠미아 오디션 위클리',P,P+30);
+  x.fillStyle=C.muted;x.font='500 28px "Noto Sans KR", sans-serif';const as=`${md(todayStr)} 기준`;x.fillText(as,W-P-x.measureText(as).width,P+30);
+  const label=(cs.r==='all'?'':regName[cs.r]+' ')+(cs.fam?cs.fam+' ':'')+'오디션';
+  x.fillStyle=C.ink;x.font='700 66px "Gowun Batang", serif';x.fillText(fit(x,`지금 지원할 수 있는`,W-2*P),P,P+130);
+  x.fillText(fit(x,`${label} ${total}건`,W-2*P),P,P+212);
+  x.fillStyle=C.brass;x.fillRect(P,P+246,120,5);
+  const top=P+290,foot=96,rowH=Math.floor((H-top-foot-P*0.3)/max);
+  if(!rows.length){x.fillStyle=C.muted;x.font='500 34px "Noto Sans KR", sans-serif';x.fillText('이번 주에는 조건에 맞는 공고가 없어요.',P,top+60)}
+  rows.forEach((r,i)=>{
+    const y=top+i*rowH,h=rowH-14;
+    x.fillStyle=C.row;rr(x,P,y,W-2*P,h,18);x.fill();
+    const pw=176;x.fillStyle=r.dday<=7?C.brass:'rgba(255,255,255,0.14)';rr(x,P+22,y+h/2-26,pw,52,26);x.fill();
+    x.fillStyle=r.dday<=7?C.dark:C.ink;x.font='700 30px "Noto Sans KR", sans-serif';const pt=pill(r);x.fillText(pt,P+22+(pw-x.measureText(pt).width)/2,y+h/2+11);
+    const tx=P+22+pw+26,tw=W-P-22-tx;
+    x.fillStyle=C.ink;x.font='700 36px "Noto Sans KR", sans-serif';x.fillText(fit(x,r.org.replace(/\s*\(.*?\)\s*/g,' ').trim(),tw),tx,y+h/2-8);
+    x.fillStyle=C.muted;x.font='500 28px "Noto Sans KR", sans-serif';x.fillText(fit(x,`${r.instruments} · ${r.position} · ${md(r.deadline)} 마감`,tw),tx,y+h/2+34);
+  });
+  x.fillStyle=C.muted;x.font='500 26px "Noto Sans KR", sans-serif';
+  const f1=total>rows.length?`외 ${total-rows.length}건 더 · 전체 목록과 원문 링크는 프로필 링크에서`:'전체 목록과 원문 링크는 프로필 링크에서';
+  x.fillText(fit(x,f1,W-2*P),P,H-P+6);
+  const blob=await new Promise((res)=>cv.toBlob(res,'image/png'));
+  lastBlob=blob;
+  $('#c-img').src=cv.toDataURL('image/png');
+}
+
+/* controls */
+document.querySelectorAll('.tabs button').forEach((b)=>b.addEventListener('click',()=>{st.r=b.dataset.r;document.querySelectorAll('.tabs button').forEach((o)=>o.setAttribute('aria-pressed',String(o===b)));render()}));
+$('#f-fam').addEventListener('change',(e)=>{st.fam=e.target.value;render()});
+$('#f-pos').addEventListener('change',(e)=>{st.pos=e.target.value;render()});
+$('#c-reg').addEventListener('change',(e)=>{cs.r=e.target.value;drawCard()});
+$('#c-fam').addEventListener('change',(e)=>{cs.fam=e.target.value;drawCard()});
+document.querySelectorAll('.seg button').forEach((b)=>b.addEventListener('click',()=>{cs.size=b.dataset.s;document.querySelectorAll('.seg button').forEach((o)=>o.setAttribute('aria-pressed',String(o===b)));drawCard()}));
+
+let downloads=null;
+$('#dl').hidden=false;$('#dl-msg').textContent='PNG 파일로 저장돼요.';
+$('#dl').addEventListener('click',async()=>{
+  if(!lastBlob)return;
+  if(!downloads){const name=`solmia-audition-${todayStr}-${cs.r}${cs.fam?'-'+cs.fam:''}-${cs.size}.png`;const u=URL.createObjectURL(lastBlob);const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);$('#dl-msg').textContent='저장했어요.';return}
+  const btn=$('#dl');btn.disabled=true;
+  const name=`solmia-audition-${todayStr}-${cs.r}${cs.fam?'-'+cs.fam:''}-${cs.size}.png`;
+  try{await downloads.save({filename:name,data:lastBlob});$('#dl-msg').textContent='저장했어요.'}
+  catch(e){const c=e&&e.code;$('#dl-msg').textContent=c==='declined'?'저장을 취소했어요.':c==='rate_limited'?'잠시 후 다시 눌러 주세요.':'이 화면에서는 저장할 수 없어요. 미리보기 이미지를 길게 눌러 저장하세요.';if(c==='unavailable'||c==='not_granted'||c==='capability_disabled'||c==='capability_removed')btn.hidden=true}
+  finally{btn.disabled=false}
+});
+
+fetch('postings.json').then((r)=>{if(!r.ok)throw new Error(r.status);return r.json()}).then((data)=>{
+  all=Array.isArray(data)?data:[];
+  for(const r of all){
+    r.reg=regOf(r);
+    if(r.closed==='Y')continue;
+    if(!r.deadline){if(r.reg!=='kr')later.push(r);continue}
+    r.dday=dayNum(r.deadline)-T;
+    if(r.dday>=0)open.push(r);
+  }
+  open.sort((a,b)=>a.dday-b.dday||String(a.org).localeCompare(String(b.org),'ko'));
+  renderTop();render();drawCard();
+}).catch(()=>{
+  $('#asof').textContent='공고를 불러오지 못했어요. 잠시 후 새로고침해 주세요.';
+  $('#grid').innerHTML='<p class="empty">공고 목록을 불러오지 못했어요.</p>';
+  $('#soon').hidden=true;$('#later').hidden=true;
+});
+}
+</script>
+</body>
+</html>
