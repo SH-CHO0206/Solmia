@@ -10,6 +10,7 @@
 | `index.html` | 페이지 전체 (HTML·CSS·스크립트 한 파일) |
 | `hero.jpg` | 상단 대표 이미지 |
 | `postings.json` | 공고 데이터. 매주 이 파일만 바꾸면 페이지가 갱신됩니다 |
+| `competitions.json` | 국내외 콩쿠르 데이터 (콩쿠르 탭) |
 | `.nojekyll` | GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 |
 
 ## GitHub Pages로 올리기
@@ -26,6 +27,13 @@ D-day와 "모집 중" 여부를 스스로 계산합니다.
 
 `postings.json`은 공고 하나가 한 줄인 배열이며, 각 항목의 키는 다음과 같습니다.
 `id, region(국내/해외), org, place(일본은 "일본 "으로 시작), family(현악·목관·금관·타악), instruments, position(수석·부수석·단원), position_detail, deadline(YYYY-MM-DD), period, audition, note, closed("Y" 또는 ""), url`
+
+## 콩쿠르 데이터
+
+`competitions.json`은 콩쿠르 하나가 한 항목인 배열입니다.
+`id, name, region(국내/해외), place(일본은 "일본 "으로 시작), audience(학생·전공자·일반부), audience_detail, family(건반·현악·목관·금관·타악·성악·실내악·작곡·지휘), instruments, deadline(YYYY-MM-DD, 미정이면 ""), period, event, influence(세계 주요/국제 공인/전통·공공/일반), influence_reason, note, url, last_checked`
+
+영향력은 WFIMC 회원 여부와 병무청 예술요원 편입 인정 목록 등 공개 자료로 나눈 참고 기준이며 공식 순위가 아닙니다.
 
 ## 주의
 
